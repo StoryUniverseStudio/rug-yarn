@@ -4,7 +4,7 @@
   "name": "rug-yarn",
   "title": "Rug yarn",
   "description": "Three-colour rug yarn for Blender and Cycles.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/rug-yarn",
@@ -13,12 +13,27 @@
   "blender": {"tested": "5.3"},
   "interface": {
     "offers": [
-      {"name": "Bright rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]},
-      {"name": "Green rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]},
-      {"name": "Grey rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]},
-      {"name": "Natural rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]},
-      {"name": "Navy rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]},
-      {"name": "Red rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "tone"]}
+      {
+        "name": "Bright rug yarn",
+        "kind": "material",
+        "file": "Rug yarn.blend",
+        "attributes": ["cavity", "grime", "pattern", "shade", "tone"]
+      },
+      {
+        "name": "Green rug yarn",
+        "kind": "material",
+        "file": "Rug yarn.blend",
+        "attributes": ["cavity", "grime", "pattern", "shade", "tone"]
+      },
+      {"name": "Grey rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "shade", "tone"]},
+      {
+        "name": "Natural rug yarn",
+        "kind": "material",
+        "file": "Rug yarn.blend",
+        "attributes": ["cavity", "grime", "pattern", "shade", "tone"]
+      },
+      {"name": "Navy rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "shade", "tone"]},
+      {"name": "Red rug yarn", "kind": "material", "file": "Rug yarn.blend", "attributes": ["cavity", "grime", "pattern", "shade", "tone"]}
     ]
   }
 }

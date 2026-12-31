@@ -18,6 +18,7 @@ material = dst.materials[0]
 
 - **Materials:** **Navy rug yarn**, **Red rug yarn**, **Green rug yarn**, **Natural rug yarn**, **Grey rug yarn**, **Bright rug yarn**.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
+- **`shade`:** from 0 to 1, how much light is lost between tufts, for a rug drawn as one flat surface. It darkens dark yarn more than pale yarn, and takes away the shine.
 - **`pattern`:** 0, 1 or 2, on faces or strands. Without it, everything is the first colour.
 - **It works on strands and on meshes.**
 

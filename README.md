@@ -36,6 +36,7 @@ If your model has these point attributes, from 0 to 1, the material responds to 
 | `tone` | Small differences from tuft to tuft |
 | `cavity` | Dirt in the corners |
 | `grime` | Dirt that is spread out |
+| `shade` | Light lost between tufts, for a rug drawn as one flat surface |
 
 **To change it,** append the material and change the settings on its **Rug yarn** node: three colours, shine and dust.
 
@@ -66,4 +67,5 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** reads `shade`, so a flat rug seen from far away is as dark as one with real pile. Everything without `shade` looks the same as before
 - **1.0.0:** first version
